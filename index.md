@@ -12,14 +12,14 @@ darkOnly: true
 
 <img class="logo" src="/logo.svg" alt="" width="176" height="176">
 
-# Ant is a typed language with errors as values, pipes for data, and goroutines.
+# The Ant Programming Language
 
 </header>
 
 <section class="feature">
 <div class="text">
 
-## Data flows left to right.
+## Pipelines.
 
 A pipe passes the value on its left as the first argument on its right. A block with `x` is a lambda.
 
@@ -71,9 +71,9 @@ open config.json: no such file or directory
 <section class="feature">
 <div class="text">
 
-## Fan out on goroutines.
+## Goroutines.
 
-Goroutines are cheap, and any function can start one. `Parallel.map` runs a function over a list on goroutines, at most `limit` at once, and returns when all of them are done.
+`Channel` and `select`, `Context` and others. `Parallel.map` runs a function over a list on goroutines, and returns when all of them are done.
 
 </div>
 <div class="shot">
