@@ -10,8 +10,9 @@
 //   ---
 //
 // The index (theme/NewsIndex.vue), the header and the older and newer links of a post
-// (theme/NewsPost.vue), the feed (feed.xml), and the image of each post (og.ts), the last two
-// written by config.mts, all read the posts here.
+// (theme/NewsPost.vue), the home page's line about the newest post (theme/LatestNews.vue), the feed
+// (feed.xml), and the image of each post (og.ts), the last two written by config.mts, all read the
+// posts here.
 //
 // The index opens with the newest post and the code that sums it up, and each post's image shows
 // the same code: the post's first code block, or the one whose fence is marked lead, as in

@@ -1,6 +1,6 @@
-// The posts in news/, newest first, for the index and the posts themselves (../news.ts). Every page
-// loads them, for a post's older and newer links, so they leave the rendered posts behind and keep
-// only the lead code of the newest, which the index shows.
+// The posts in news/, newest first, for the index, the posts themselves, and the home page's line
+// about the newest (../news.ts). Every page loads them, for a post's older and newer links, so they
+// leave the rendered posts behind and keep only the lead code of the newest, which the index shows.
 import { createContentLoader } from "vitepress";
 import { leadCode, newsGlob, toPosts, type Post } from "../news";
 

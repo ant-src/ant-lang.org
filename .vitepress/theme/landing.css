@@ -1,7 +1,8 @@
-/* The landing pages, the home page and one per editor: one sentence, then rows that pair a
-   sentence or two with a shot, a short program and what it prints or a looping video of the
-   editor, sides alternating. The type carries the page: Inter's optical size gives the headlines
-   their display cut, and the shots are the only color. The pages are dark only, the studio look:
+/* The landing pages, the home page and one per editor: an opening, the ant over the language's
+   name on the home page and one sentence on an editor's, then rows that pair a sentence or two
+   with a shot, a short program and what it prints or a looping video of the editor, sides
+   alternating. The type carries the page: Inter's optical size gives the headlines their display
+   cut, and the ant and the shots are the only color. The pages are dark only, the studio look:
    a black page with charcoal panels. Their frontmatter sets darkOnly, which keeps the site dark
    while they are open and hides the appearance switch (theme/index.ts). Everything is scoped
    under .landing, and the page's black reaches the nav through :root:has(.landing). */
@@ -286,7 +287,7 @@
   }
 
   .landing .hero .stage ~ h1 {
-    font-size: 44px;
+    font-size: 40px;
   }
 
   .landing section.feature,
@@ -327,7 +328,7 @@
   }
 
   .landing .hero .stage ~ h1 {
-    font-size: 34px;
+    font-size: 32px;
   }
 
   .landing .shot {
