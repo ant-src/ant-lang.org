@@ -12,6 +12,7 @@ import "./landing.css";
 import "./news.css";
 import AntTrail from "./AntTrail.vue";
 import EditorShots from "./EditorShots.vue";
+import LatestNews from "./LatestNews.vue";
 import NewsIndex from "./NewsIndex.vue";
 import NewsPost from "./NewsPost.vue";
 import Preview from "./Preview.vue";
@@ -31,6 +32,7 @@ export default {
   enhanceApp({ app }) {
     app.component("AntTrail", AntTrail);
     app.component("EditorShots", EditorShots);
+    app.component("LatestNews", LatestNews);
     app.component("NewsIndex", NewsIndex);
     app.component("Preview", Preview);
     app.component("Underground", Underground);

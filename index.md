@@ -10,9 +10,13 @@ darkOnly: true
 
 <header class="hero">
 
-<img class="logo" src="/logo.svg" alt="" width="176" height="176">
+<div class="stage">
+<img class="logo" src="/logo.svg" alt="" width="360" height="360">
+</div>
 
 # The Ant Programming Language
+
+<LatestNews />
 
 </header>
 
