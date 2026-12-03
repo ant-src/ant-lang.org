@@ -86,9 +86,10 @@
 
 /* The opening of the home page, lit like a product shot: the ant stands on a glossy black floor
    that shows its reflection and a glow in its colors. The headline names the language right after
-   it, so the image is left unnamed. The floor is where the feet are, 81.5% down the image: the
-   reflection is the same image flipped about that line, and it fades out a little below it. The
-   stage rises into place as the page opens. */
+   it, so the image is left unnamed. The reflection is logo-mirror.svg, the logo upside down with
+   each leg moved to meet its own foot: the feet stand at different heights, so no single line
+   mirrors them all. It sits 62.9% of the image's height below the logo's top, where the feet
+   touch, and fades out a little below them. The stage rises into place as the page opens. */
 .landing .hero:has(> .stage) {
   padding-top: 40px;
 }
@@ -125,13 +126,12 @@
 }
 
 .landing .hero .stage::after {
-  inset: 63% 0 auto;
+  inset: 62.9% 0 auto;
   height: 100%;
-  background: url("/logo.svg") center / 100% 100% no-repeat;
-  transform: scaleY(-1);
+  background: url("/logo-mirror.svg") center / 100% 100% no-repeat;
   opacity: 0.3;
-  -webkit-mask-image: linear-gradient(to top, #000 18%, transparent 45%);
-  mask-image: linear-gradient(to top, #000 18%, transparent 45%);
+  -webkit-mask-image: linear-gradient(#000 18%, transparent 45%);
+  mask-image: linear-gradient(#000 18%, transparent 45%);
 }
 
 .landing .hero .stage ~ h1 {
