@@ -14,7 +14,7 @@ darkOnly: true
 <img class="logo" src="/logo.svg" alt="" width="360" height="360">
 </div>
 
-# The Ant Programming Language
+# Ant Programming Language
 
 <LatestNews />
 
