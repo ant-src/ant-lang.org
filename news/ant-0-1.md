@@ -32,8 +32,8 @@ if config is Err { println(config.error.message) }
 open config.json: no such file or directory
 ```
 
-A bug panics instead, and ends the program with a trace. The design note
-[Why no exceptions](/docs/design/errors-are-values) goes through the split and what it costs.
+A bug panics instead, and ends the program with a trace. The
+[errors guide](/docs/guide/errors) goes through the split.
 
 ## Data flows left to right
 
@@ -73,7 +73,7 @@ println(squares)
 [1, 4, 9, 16]
 ```
 
-[Why goroutines and not async](/docs/design/no-async) explains the choice.
+The [concurrency guide](/docs/guide/concurrency) covers goroutines, channels, and contexts.
 
 ## Get started
 

@@ -23,7 +23,7 @@ type Item = { title: string; url: string; note?: string };
 
 // The sections of the docs in the order llms-full.txt holds them: what teaches first, then what is
 // looked up. A section not named here follows them.
-const order = ["start", "tour", "guide", "howto", "coming-from", "design", "tools", "language", "lib"];
+const order = ["start", "tour", "guide", "howto", "coming-from", "tools", "language", "lib"];
 
 export function writeLlms(pages: DocsPage[], posts: Post[], outDir: string, origin: string): void {
   // A section's index page leads the section, and the index of the docs leads them all.
@@ -79,7 +79,6 @@ export function writeLlms(pages: DocsPage[], posts: Post[], outDir: string, orig
       // The name llmstxt.org gives the list a reader short of room can skip.
       "Optional",
       [
-        ...under("design").map((page) => item(page)),
         ...posts.map((post) => ({
           title: post.version ? `Ant ${post.version}: ${post.title}` : post.title,
           url: `${origin}${post.url}`,

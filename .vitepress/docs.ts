@@ -40,7 +40,6 @@ const learn: Section[] = [
   ["guide", "Language guide"],
   ["howto", "How-to guides"],
   ["coming-from", "Coming from"],
-  ["design", "Design notes"],
 ];
 const reference: Section[] = [
   ["language", "Language reference"],
@@ -50,7 +49,7 @@ const reference: Section[] = [
 
 // Each area has a sidebar of its own, which lists the sections in it. The library is an area apart:
 // its main page lists the namespaces, and each namespace has its own sidebar.
-const areas = [["start", "tour"], ["guide", "coming-from", "design"], ["howto"], ["language", "tools"]];
+const areas = [["start", "tour"], ["guide", "coming-from"], ["howto"], ["language", "tools"]];
 const sectionTitles = new Map([...learn, ...reference]);
 for (const [dir] of [...learn, ...reference]) {
   if (dir !== "lib" && areas.flat().filter((d) => d === dir).length !== 1) {
